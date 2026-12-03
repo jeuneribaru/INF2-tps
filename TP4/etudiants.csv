@@ -1,0 +1,4 @@
+nom,annee_naissance,gpa,connais_python
+Alice,2001,3.8,True
+Bob,2000,2.5,False
+Charlie,2002,4.0,True
